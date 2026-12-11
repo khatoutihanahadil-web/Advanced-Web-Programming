@@ -1,0 +1,20 @@
+Implemented by: [Khatouti Hana Hadil / Moali Maria]
+
+Exercise 7 – AJAX (serie 03)
+
+Use Case: Display Attendance Statistics
+
+Description
+
+The application allows the user to select a session from a dropdown list. When a session is selected, AJAX sends a request to the server using jQuery. The server returns attendance statistics in JSON format, including the number of present students, absent students, and participating students. The results are displayed automatically on the page without reloading it.
+
+Benefits
+
+Saves time by avoiding page reloads.
+
+Provides a faster and smoother user experience.
+
+Displays information dynamically.
+
+Makes the application more interactive.
+
